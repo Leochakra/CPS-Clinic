@@ -4,6 +4,7 @@
 export const clinic = {
   name: 'DR.CPS Speciality & Diabetic Clinic',
   shortName: 'DR.CPS',
+  wordmarkSub: 'Clinic & Labs',
   tagline: 'Comprehensive Care for Diabetes, Heart, Kidney & Internal Medicine',
   location: 'Podanur, Coimbatore',
   address:
@@ -49,30 +50,48 @@ export const stats = [
 export const doctor = {
   name: 'Dr. S. S. Chakravarthi',
   initials: 'SSC',
-  degrees: 'MBBS, MD (General Medicine)',
-  title: 'Consultant Physician & Diabetologist',
+  degrees: 'MBBS, MD, DNB (General Medicine), CPCDM, CCOPM',
+  title: 'Consultant Physician · Diabetologist · Cardiometabolic Specialist',
   credentials: [
     'MBBS',
     'MD – General Medicine',
-    'CPCDM fellowship in diabetology',
-    'Certified in obesity prevention & management (PHFI)',
-    'BLS certified',
-    'ACLS certified',
+    'DNB – General Medicine',
+    'CPCDM',
+    'CCOPM',
   ],
   academic:
-    'Assistant Professor, Department of General Medicine — active member of the academic faculty involved in undergraduate medical education.',
+    'Associate Professor, Department of General Medicine — Member of the Medical Education Unit (MEU). Postgraduate training completed at Government Rajaji Hospital, Madurai Medical College, one of Tamil Nadu\u2019s premier tertiary care teaching institutions.',
+  certifications: [
+    'Heart Failure Management — Heart Failure Association of India',
+    'Advanced Cardiovascular Life Support (ACLS) Provider',
+    'Basic Life Support (BLS) Provider',
+  ],
   interests: [
-    'Cardio-metabolic medicine',
-    'Diabetes mellitus (Type 1, Type 2, gestational)',
-    'Obesity & weight management',
+    'Diabetes Mellitus',
     'Hypertension',
-    'Thyroid disorders',
-    'Preventive healthcare',
+    'Thyroid Disorders',
+    'Obesity & Weight Management',
+    'Heart Failure',
+    'Coronary Artery Disease',
+    'Dyslipidaemia',
+    'Chronic Kidney Disease',
+    'Fatty Liver Disease',
+    'Respiratory Disorders (Asthma & COPD)',
+    'Gastrointestinal Disorders',
+    'Infectious Diseases',
+    'General Internal Medicine',
+    'Preventive Cardiometabolic Care',
   ],
   quote:
-    'I believe in evidence-based medicine, ethical practice, patient education, and long-term partnerships to help individuals lead healthier lives.',
+    'Delivering ethical, evidence-based, compassionate, and personalized medical care — with a focus on prevention, early diagnosis, and long-term health.',
   homepageIntro:
-    'With a CPCDM fellowship in diabetology, certification in obesity prevention and management (PHFI), and academic experience as Assistant Professor of General Medicine, Dr. Chakravarthi brings together clinical depth and teaching-grade rigour to every consultation. His special interests include cardio-metabolic medicine, diabetes, obesity, hypertension, thyroid disorders, and preventive healthcare.',
+    'Associate Professor of General Medicine and Consultant Physician with an MD and DNB in General Medicine, additional certification in Comprehensive Diabetes Management (CPCDM) and Obesity Prevention & Management (CCOPM), and Heart Failure, ACLS and BLS certifications. Special interests include diabetes, hypertension, thyroid, obesity, heart failure, and preventive cardiometabolic care.',
+  aboutBio: [
+    'Dr. S. S. Chakravarthi is an Associate Professor of General Medicine and Consultant Physician with expertise in the diagnosis and management of acute and chronic medical illnesses. He completed his MD and DNB in General Medicine with postgraduate training at the prestigious Government Rajaji Hospital, Madurai Medical College, one of Tamil Nadu\u2019s premier tertiary care teaching institutions.',
+    'He has completed the Certified Physician in Comprehensive Diabetes Management (CPCDM) and the Certificate Course in Obesity Prevention & Management (CCOPM). He has also undergone certification in Heart Failure Management from the Heart Failure Association of India and is a certified Basic Life Support (BLS) and Advanced Cardiovascular Life Support (ACLS) Provider.',
+    'His clinical interests include Diabetes, Hypertension, Thyroid Disorders, Obesity, Heart Failure, Coronary Artery Disease, Chronic Kidney Disease, Dyslipidaemia, Fatty Liver Disease, Respiratory Diseases, Infectious Diseases, and Preventive Cardiometabolic Care.',
+    'Dr. Chakravarthi is committed to providing ethical, evidence-based, and compassionate medical care with a strong emphasis on accurate diagnosis, individualized treatment, preventive healthcare, lifestyle modification, and long-term disease management. His goal is to help patients achieve better health through modern medicine, patient education, and continuous follow-up.',
+  ],
 };
 
 // Homepage featured services (asymmetric 2-col: index 0 primary/blue, index 1 secondary/white)

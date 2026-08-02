@@ -62,9 +62,19 @@ def main():
     # Green accent bar
     d.rounded_rectangle((0, 110, 10, 520), radius=6, fill=GREEN)
 
+    # Composite the clinic logo mark above the wordmark (skipped if absent)
+    logo_src = os.path.join(os.path.dirname(__file__), '..', 'public', 'logo-512.png')
+    if os.path.exists(logo_src):
+        mark = Image.open(logo_src).convert('RGBA')
+        mark = mark.resize((96, 96), Image.LANCZOS)
+        img.paste(mark, ((W - 96) // 2, 40), mark)
+    else:
+        print(f'note: {logo_src} not found — skipping logo composite')
+
     # Fonts
     eyebrow_f = find_font(['HelveticaNeue', 'Helvetica'], 22)
     brand_f   = find_font(['HelveticaNeueBold', 'Helvetica Bold', 'Helvetica'], 168)
+    sub_f     = find_font(['HelveticaNeueBold', 'Helvetica Bold', 'Helvetica'], 28)
     tag_f     = find_font(['HelveticaNeueBold', 'Helvetica Bold', 'Helvetica'], 30)
     foot_f    = find_font(['HelveticaNeue', 'Helvetica'], 17)
     stars_f   = find_font(['Apple Symbols', 'HelveticaNeue', 'Helvetica'], 18)
@@ -80,11 +90,15 @@ def main():
     # Brand mark
     draw_centered('DR.CPS', brand_f, 220, WHITE)
 
+    # Sub-mark under the wordmark — matches header/footer lockup
+    draw_centered('C L I N I C   &   L A B S', sub_f, 400, TINT)
+
     # Tagline
-    draw_centered('Podanur, Coimbatore', tag_f, 420, LEAF)
+    draw_centered('Podanur, Coimbatore', tag_f, 460, LEAF)
 
     # Footer left
-    d.text((80, 574), 'Dr. S. S. Chakravarthi  ·  MD, CPCDM', font=foot_f, fill=TINT)
+
+    d.text((80, 574), 'Dr. S. S. Chakravarthi  ·  MD, DNB, CPCDM', font=foot_f, fill=TINT)
 
     # Footer right — stars + rating
     stars = '\u2605\u2605\u2605\u2605\u2605'

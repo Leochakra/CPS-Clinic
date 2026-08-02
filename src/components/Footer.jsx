@@ -37,19 +37,68 @@ export default function Footer() {
           gridTemplateColumns: '1fr',
         }}
       >
+
         {/* Column 1 — Identity */}
         <div>
           <div
             style={{
-              fontFamily: 'Poppins',
-              fontWeight: 700,
-              fontSize: 20,
-              color: C.white,
-              letterSpacing: '-0.3px',
-              marginBottom: 12,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 12,
+              marginBottom: 14,
             }}
           >
-            {clinic.shortName}
+            <span
+              aria-hidden="true"
+              style={{
+                display: 'block',
+                width: 44,
+                height: 44,
+                flexShrink: 0,
+                backgroundColor: C.white,
+                WebkitMaskImage: `url(${import.meta.env.BASE_URL || '/'}logo-mono.svg)`.replace('(//', '(/'),
+                maskImage: `url(${import.meta.env.BASE_URL || '/'}logo-mono.svg)`.replace('(//', '(/'),
+                WebkitMaskRepeat: 'no-repeat',
+                maskRepeat: 'no-repeat',
+                WebkitMaskPosition: 'center',
+                maskPosition: 'center',
+                WebkitMaskSize: 'contain',
+                maskSize: 'contain',
+              }}
+            />
+            <span
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 2,
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'Poppins',
+                  fontWeight: 700,
+                  fontSize: 20,
+                  color: C.white,
+                  letterSpacing: '-0.3px',
+                  lineHeight: 1,
+                }}
+              >
+                {clinic.shortName}
+              </span>
+              <span
+                style={{
+                  fontFamily: 'Inter',
+                  fontWeight: 500,
+                  fontSize: 10,
+                  letterSpacing: '1.4px',
+                  textTransform: 'uppercase',
+                  color: C.footerMid,
+                  lineHeight: 1,
+                }}
+              >
+                {clinic.wordmarkSub}
+              </span>
+            </span>
           </div>
           <p style={{ fontSize: 14, lineHeight: 1.7, color: C.footerMid, maxWidth: 360 }}>
             {clinic.tagline}. Trusted physician and diabetologist care in Podanur, Coimbatore.

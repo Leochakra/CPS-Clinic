@@ -51,25 +51,69 @@ export default function Header() {
           gap: 28,
         }}
       >
+
         {/* Logo */}
         <Link
           to="/"
           onClick={() => setOpen(false)}
+          aria-label={`${clinic.shortName} ${clinic.wordmarkSub}`}
           style={{
             display: 'flex',
-            alignItems: 'baseline',
-            gap: 8,
-            fontFamily: 'Poppins',
-            fontWeight: 700,
-            color: C.primary,
-            letterSpacing: '-0.3px',
+            alignItems: 'center',
+            gap: 10,
             minHeight: 44,
-            lineHeight: '44px',
             flexShrink: 0,
             whiteSpace: 'nowrap',
+            textDecoration: 'none',
           }}
         >
-          <span style={{ fontSize: 20 }}>{clinic.shortName}</span>
+
+          <span
+            aria-hidden="true"
+            style={{
+              display: 'block',
+              width: 36,
+              height: 36,
+              flexShrink: 0,
+              backgroundColor: C.primary,
+              WebkitMaskImage: `url(${import.meta.env.BASE_URL || '/'}logo-mono.svg)`.replace('(//', '(/'),
+              maskImage: `url(${import.meta.env.BASE_URL || '/'}logo-mono.svg)`.replace('(//', '(/'),
+              WebkitMaskRepeat: 'no-repeat',
+              maskRepeat: 'no-repeat',
+              WebkitMaskPosition: 'center',
+              maskPosition: 'center',
+              WebkitMaskSize: 'contain',
+              maskSize: 'contain',
+            }}
+          />
+          <span
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'flex-start',
+              gap: 2,
+              fontFamily: 'Poppins',
+              fontWeight: 700,
+              color: C.primary,
+              letterSpacing: '-0.3px',
+              lineHeight: 1,
+            }}
+          >
+            <span style={{ fontSize: 20 }}>{clinic.shortName}</span>
+            <span
+              style={{
+                fontFamily: 'Inter',
+                fontWeight: 500,
+                fontSize: 10,
+                letterSpacing: '1.4px',
+                textTransform: 'uppercase',
+                color: C.muted,
+                lineHeight: 1,
+              }}
+            >
+              {clinic.wordmarkSub}
+            </span>
+          </span>
         </Link>
 
         {/* Desktop nav — hidden below 900px */}

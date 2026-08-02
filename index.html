@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0A4D8C" />
     <meta name="description" content="DR.CPS Speciality & Diabetic Clinic — trusted physician and diabetologist care for diabetes, heart, kidney, and lifestyle-related conditions in Podanur, Coimbatore." />
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,6 +25,7 @@
       Verified against Google's Rich Results test schema. Update address /
       phone / hours here when they land in constants/content.js at launch.
     -->
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -65,16 +73,18 @@
           "@id": "https://drcps.clinic/#physician",
           "name": "Dr. S. S. Chakravarthi",
           "honorificPrefix": "Dr.",
-          "jobTitle": "Consultant Physician & Diabetologist",
-          "description": "Consultant physician and diabetologist with a special interest in cardio-metabolic medicine. MD in General Medicine and CPCDM fellowship in diabetology.",
-          "medicalSpecialty": ["Diabetology", "InternalMedicine"],
+          "jobTitle": "Consultant Physician, Diabetologist & Cardiometabolic Specialist",
+          "description": "Associate Professor of General Medicine and Consultant Physician with MD and DNB in General Medicine, and additional certifications in Comprehensive Diabetes Management (CPCDM), Obesity Prevention & Management (CCOPM), Heart Failure Management (HFAI), ACLS and BLS.",
+          "medicalSpecialty": ["Diabetology", "InternalMedicine", "Cardiology"],
           "hasCredential": [
             { "@type": "EducationalOccupationalCredential", "name": "MBBS" },
             { "@type": "EducationalOccupationalCredential", "name": "MD – General Medicine" },
-            { "@type": "EducationalOccupationalCredential", "name": "CPCDM Fellowship in Diabetology" },
-            { "@type": "EducationalOccupationalCredential", "name": "PHFI Certified – Obesity Prevention & Management" },
-            { "@type": "EducationalOccupationalCredential", "name": "BLS Certified" },
-            { "@type": "EducationalOccupationalCredential", "name": "ACLS Certified" }
+            { "@type": "EducationalOccupationalCredential", "name": "DNB – General Medicine" },
+            { "@type": "EducationalOccupationalCredential", "name": "CPCDM – Certified Physician in Comprehensive Diabetes Management" },
+            { "@type": "EducationalOccupationalCredential", "name": "CCOPM – Certificate Course in Obesity Prevention & Management" },
+            { "@type": "EducationalOccupationalCredential", "name": "Heart Failure Management – Heart Failure Association of India" },
+            { "@type": "EducationalOccupationalCredential", "name": "ACLS Provider" },
+            { "@type": "EducationalOccupationalCredential", "name": "BLS Provider" }
           ],
           "worksFor": { "@id": "https://drcps.clinic/#clinic" }
         }
@@ -119,11 +129,36 @@
         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         z-index: 1;
       }
+
+      .drcps-boot-logo {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 14px;
+        display: block;
+        background-color: #0A4D8C;
+        -webkit-mask: url(/logo-mono.svg) center / contain no-repeat;
+                mask: url(/logo-mono.svg) center / contain no-repeat;
+      }
       .drcps-boot-mark {
         font-weight: 700;
         font-size: 22px;
         letter-spacing: -0.4px;
         color: #0A4D8C;
+        line-height: 1;
+      }
+      .drcps-boot-sub {
+        margin-top: 4px;
+        font-weight: 500;
+        font-size: 10.5px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #5B7184;
+        line-height: 1;
+      }
+      .drcps-boot-lockup {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
       }
       .drcps-boot-spinner {
         width: 32px; height: 32px;
@@ -151,7 +186,11 @@
     <div id="root">
       <div class="drcps-boot" role="status" aria-live="polite" aria-label="Loading DR.CPS Speciality &amp; Diabetic Clinic">
         <div class="drcps-boot-spinner" aria-hidden="true"></div>
-        <div class="drcps-boot-mark">DR.CPS</div>
+        <div class="drcps-boot-lockup">
+          <span class="drcps-boot-logo" aria-hidden="true"></span>
+          <div class="drcps-boot-mark">DR.CPS</div>
+          <div class="drcps-boot-sub">Clinic &amp; Labs</div>
+        </div>
         <div class="drcps-boot-caption">Loading</div>
       </div>
     </div>

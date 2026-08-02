@@ -152,17 +152,52 @@ export default function AboutPage() {
                     color: C.muted,
                   }}
                 >
-                  Dr. S. S. Chakravarthi is a consultant physician and diabetologist with a special
-                  clinical interest in cardio-metabolic medicine — the connected management of diabetes,
-                  obesity, hypertension, and thyroid disorders. He combines an MD in General Medicine
-                  with a CPCDM fellowship in diabetology.
+
+                  {doctor.aboutBio[0]}
                 </p>
+                {doctor.aboutBio.slice(1).map((para, i) => (
+                  <p
+                    key={i}
+                    style={{
+                      marginTop: 14,
+                      fontSize: 16,
+                      lineHeight: 1.65,
+                      color: C.muted,
+                    }}
+                  >
+                    {para}
+                  </p>
+                ))}
 
                 {/* Credential chips */}
                 <div style={{ marginTop: 22, display: 'flex', flexWrap: 'wrap', gap: 8 }}>
                   {doctor.credentials.map((c) => (
                     <Chip key={c}>{c}</Chip>
                   ))}
+                </div>
+
+                {/* Certifications */}
+                <div
+                  style={{
+                    marginTop: 20,
+                    fontSize: 13.5,
+                    lineHeight: 1.65,
+                    color: C.muted,
+                  }}
+                >
+                  <span
+                    style={{
+                      fontSize: 12,
+                      color: C.green,
+                      fontWeight: 600,
+                      letterSpacing: '0.4px',
+                      textTransform: 'uppercase',
+                      marginRight: 8,
+                    }}
+                  >
+                    Also certified in
+                  </span>
+                  {doctor.certifications.join(' · ')}
                 </div>
 
                 {/* Academic role */}
