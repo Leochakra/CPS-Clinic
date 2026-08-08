@@ -102,7 +102,7 @@ def main():
 
     # Footer right — stars + rating
     stars = '\u2605\u2605\u2605\u2605\u2605'
-    rating = '4.9 · 59 Google reviews'
+    rating = '4.9 · 68 Google reviews'
     rating_w = d.textbbox((0, 0), rating, font=foot_f)[2]
     stars_w = d.textbbox((0, 0), stars, font=stars_f)[2]
     right_edge = W - 80

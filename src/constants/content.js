@@ -204,11 +204,20 @@ export const journey = [
 
 export const googleReviews = {
   rating: 4.9,
-  count: 59,
+  count: 68,
   url: 'https://maps.app.goo.gl/z6f6vA3YHe4HdBQeA',
 };
 
 export const testimonials = [
+  {
+    quote:
+      'I took my mother to DR.CPS Clinic for diabetes treatment, and we had a very positive experience. Dr. Chakravarthi carefully evaluated her condition, adjusted her medications to the proper dosage, and provided clear dietary guidance.',
+    name: 'Rahees Rockers',
+    date: '3 weeks ago',
+    rating: 5,
+    featured: true,
+    source: 'Google',
+  },
   {
     quote:
       "Hands down the best in business in Coimbatore. Among many doctors — especially diabetologists and big corporates who are mainly focussed on making money — he's one of the few who is still with a service mindset and approachable character.",
@@ -270,7 +279,7 @@ export const testimonials = [
     quote:
       'My husband had been suffering from Rheumatoid Arthritis for the past 6 years. We consulted many doctors and tried several treatments, but nothing gave him relief. We even underwent treatment in Andhra, but that too did not help.',
     name: 'Renuga',
-    date: 'a month ago',
+    date: '2 months ago',
     rating: 4,
     source: 'Google',
     truncated: true,
