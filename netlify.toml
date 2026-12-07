@@ -13,7 +13,7 @@
   # vite.config.js: `const base = process.env.VITE_BASE ?? '/CPS-Clinic/'`
   VITE_BASE   = "/"
   # Full origin the sitemap generator embeds in <loc> tags.
-  SITE_ORIGIN = "https://drcps.clinic"
+  SITE_ORIGIN = "https://drcpsclinic.com"
 
 # React Router / SPA fallback — every unknown path should serve index.html
 # so client-side routing can resolve it. `/admin` is served by Decap and
