@@ -35,6 +35,8 @@ const STATIC_ROUTES = [
   { path: '/updates',                      changefreq: 'weekly',  priority: '0.7' },
   { path: '/resources',                    changefreq: 'monthly', priority: '0.7' },
   { path: '/contact',                      changefreq: 'monthly', priority: '0.9' },
+  // Standalone static  file (public/privacy.html), not an SPA route.
+  { path: '/privacy.html',                 changefreq: 'monthly', priority: '0.5' },
 ];
 
 // Extract the `date:` field from an index.md's YAML frontmatter without

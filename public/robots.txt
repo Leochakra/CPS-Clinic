@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /dev/
 
-Sitemap: https://drcps.clinic/sitemap.xml
+Sitemap: https://drcpsclinic.com/sitemap.xml
