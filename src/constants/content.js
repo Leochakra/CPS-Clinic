@@ -60,7 +60,7 @@ export const doctor = {
     'CCOPM',
   ],
   academic:
-    'Associate Professor, Department of General Medicine — Member of the Medical Education Unit (MEU). Postgraduate training completed at Government Rajaji Hospital, Madurai Medical College, one of Tamil Nadu\u2019s premier tertiary care teaching institutions.',
+    'Associate Professor, Department of General Medicine. Postgraduate training completed at Government Rajaji Hospital, Madurai Medical College, one of Tamil Nadu\u2019s premier tertiary care teaching institutions.',
   certifications: [
     'Heart Failure Management — Heart Failure Association of India',
     'Advanced Cardiovascular Life Support (ACLS) Provider',
