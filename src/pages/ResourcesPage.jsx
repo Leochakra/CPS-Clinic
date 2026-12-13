@@ -170,36 +170,28 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      {/* Coming soon note */}
+{/* Downloads & articles */}
       <section style={{ background: C.surface }}>
         <div className="drcps-container" style={{ padding: '48px var(--pad-x) 72px' }}>
           <FadeIn>
-            <div
-              style={{
-                background: C.tint,
-                borderRadius: 16,
-                padding: '24px 24px',
-                display: 'flex',
-                gap: 14,
-                alignItems: 'flex-start',
-                maxWidth: 820,
-              }}
-            >
-              <div
+            <SectionHead
+              eyebrow="Downloads & articles"
+              title="Take it home, share it, print it"
+              subtitle="Downloadable diet charts and short articles on diabetes care and lifestyle — updated regularly."
+            />
+          </FadeIn>
+
+          <FadeIn delay={60}>
+            <div style={{ marginTop: 32, maxWidth: 820 }}>
+              <article
+                className="drcps-card"
                 style={{
-                  width: 36,
-                  height: 36,
-                  borderRadius: 10,
                   background: C.white,
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  flexShrink: 0,
+                  border: `1px solid ${C.border}`,
+                  borderRadius: 16,
+                  padding: '22px 24px',
                 }}
               >
-                <Svg name="clipboard" size={18} color={C.primary} sw={1.75} />
-              </div>
-              <div>
                 <div
                   style={{
                     fontSize: 12,
@@ -207,16 +199,23 @@ export default function ResourcesPage() {
                     fontWeight: 600,
                     letterSpacing: '0.4px',
                     textTransform: 'uppercase',
-                    marginBottom: 4,
+                    marginBottom: 6,
                   }}
                 >
-                  Coming soon
+                  Healthy eating · 13 December 2026
                 </div>
-                <div style={{ fontSize: 15, lineHeight: 1.6, color: C.ink }}>
-                  Downloadable diet charts, articles, and short video explainers on diabetes care and
-                  lifestyle modification — updated regularly.
+                <h3 style={{ fontSize: 18, fontWeight: 700, color: C.ink, lineHeight: 1.3 }}>
+                  Healthy Plate for Diabetes: A Simple Guide to Balanced Eating
+                </h3>
+                <p style={{ marginTop: 8, fontSize: 14, lineHeight: 1.65, color: C.muted }}>
+                  Learn how to build a balanced diabetes-friendly plate with vegetables, protein, whole grains and practical Indian meal choices.
+                </p>
+                <div style={{ marginTop: 16 }}>
+                  <Button variant="outline" to="/updates/healthy-plate-for-diabetes" icon="arrowRight">
+                    Read the article
+                  </Button>
                 </div>
-              </div>
+              </article>
             </div>
           </FadeIn>
         </div>
