@@ -215,7 +215,8 @@ export default function ResourcesPage() {
                     Read the article
                   </Button>
                 </div>
-              </article>
+              </article> <article className="drcps-card" style={{ background: C.white, border: '1px solid ' + C.border, borderRadius: 16, padding: '22px 24px', marginTop: 16 }}> <div style={{ fontSize: 12, color: C.primary, fontWeight: 600, letterSpacing: '0.4px', textTransform: 'uppercase', marginBottom: 6 }}>Awareness · 19 December 2026</div> <h3 style={{ fontSize: 18, fontWeight: 700, color: C.ink, lineHeight: 1.3 }}>8 Early Warning Signs of Diabetes</h3> <p style={{ marginTop: 8, fontSize: 14, lineHeight: 1.65, color: C.muted }}>Diabetes often develops slowly and many people feel well while blood sugar is already high. Know the 8 early warning signs and when to get tested.</p> <div style={{ marginTop: 16, display: 'flex', gap: 10, flexWrap: 'wrap' }}> <Button variant="outline" to="/updates/8-early-warning-signs-of-diabetes" icon="arrowRight">Read the article</Button> <Button variant="outline" to="/downloads/8-early-warning-signs-of-diabetes.jpg" icon="arrowRight">Download the poster</Button> </div> </article>
+              
             </div>
           </FadeIn>
         </div>
