@@ -6,49 +6,64 @@ tags: [diabetes, HbA1c, blood sugar, screening]
 location: Podanur, Coimbatore
 author: DR.CPS Clinic Team
 excerpt: >
-  Fasting sugar, post-meal sugar and HbA1c each tell a different story.
-  Know the normal, prediabetes and diabetes ranges — and why a normal
-  fasting value alone does not always mean good control.
-coverAlt: "Know Your Blood Sugar Numbers poster — FBS, PPBS and HbA1c explained by DR.CPS Speciality and Diabetic Clinic."
+  "My fasting sugar is normal, so my diabetes is controlled — correct?"
+  Not always. Fasting sugar is one photo; HbA1c is the full album of
+  the last 3 months. Know your numbers.
+coverAlt: "Know Your Blood Sugar Numbers — FBS, PPBS and HbA1c, DR.CPS Speciality and Diabetic Clinic."
 featured: true
 ---
 
-Three tests. Three different views of your blood sugar. Understanding what each number means helps you and your doctor judge control properly — not by one reading alone.
+"Doctor, my fasting sugar is normal. So my diabetes is controlled, correct?"
 
-## 1. Fasting Blood Sugar (FBS)
+Not always. This is one of the most common misunderstandings we see in clinic. One normal fasting value can hide high sugar after meals — and a high HbA1c behind it.
 
-Blood sugar after at least **8 hours of fasting**, usually before breakfast. It shows your baseline sugar when no food is influencing it.
+Think of it like this: fasting sugar is one photo. HbA1c is the full album of the last 3 months.
 
-## 2. Post-Meal Blood Sugar (PPBS)
+![Know Your Blood Sugar Numbers poster — full poster](./poster.jpg)
 
-Blood sugar usually measured **2 hours after starting a meal**. It shows how well your body handles the sugar rise from food.
+## The 3 tests, simply
 
-## 3. HbA1c (Glycated Hemoglobin)
+**1. Fasting Blood Sugar (FBS)**
+Sugar after at least 8 hours without food, usually before breakfast. This is your baseline.
+வெறும் வயிற்றில் எடுக்கும் சர்க்கரை அளவு.
 
-Your **average blood sugar over the past 2–3 months**. It is not affected by one day's food, so it is the best single measure of overall control.
+**2. Post-Meal Blood Sugar (PPBS)**
+Sugar 2 hours after starting a meal. This shows how your body handles food.
+சாப்பிட்ட 2 மணி நேரத்திற்குப் பிறகு எடுக்கும் அளவு.
 
-## Diagnostic numbers
+**3. HbA1c**
+Your average sugar over the past 2–3 months. One good day or one bad day cannot change it. This is the truest measure of control.
+கடந்த 2–3 மாத சராசரி சர்க்கரை அளவு.
 
-| Test | Normal | Prediabetes | Diabetes |
+## What is normal? What is diabetes?
+
+| Test | Normal | Prediabetes (warning) | Diabetes |
 |---|---|---|---|
-| Fasting plasma glucose | < 100 mg/dL | 100–125 mg/dL | ≥ 126 mg/dL |
-| 2-hour 75-g OGTT | < 140 mg/dL | 140–199 mg/dL | ≥ 200 mg/dL |
-| HbA1c | < 5.7% | 5.7–6.4% | ≥ 6.5% |
+| Fasting | below 100 | 100–125 | 126 or above |
+| 2-hour glucose test (OGTT) | below 140 | 140–199 | 200 or above |
+| HbA1c | below 5.7% | 5.7–6.4% | 6.5% or above |
 
-Note: the 2-hour diagnostic thresholds apply to a standard 75-g oral glucose tolerance test (OGTT), not to a routine post-meal (PPBS) test after your usual food. A single abnormal value usually needs confirmation with a repeat test, unless symptoms are present.
+Units: mg/dL for sugar values.
 
-## Treatment target
+One small note: the 2-hour diagnostic number is for the standard glucose drink test (OGTT) done in the lab — not for sugar checked after your regular home meal. And one abnormal report usually needs a repeat test to confirm diabetes.
 
-For many adults with diabetes, a common HbA1c target is **below 7%**. Your personal target may differ based on age, other medical conditions and risk of low blood sugar — your doctor will individualise it.
+## What should YOUR target be?
 
-## Key takeaway
+For many adults with diabetes, we aim for HbA1c **below 7%**. But your target is personal — age, other illnesses and low-sugar risk all matter. Ask your doctor: "What is my HbA1c target?"
 
-A normal fasting sugar does **not** always mean your diabetes is well controlled. Post-meal rises and a high HbA1c can hide behind a normal fasting value.
+## Remember this one line
 
-## Consult your doctor if
+**Normal fasting sugar does not always mean good control. Know your HbA1c.**
+வெறும் வயிற்று சர்க்கரை சாதாரணமாக இருந்தாலும், HbA1c அதிகமாக இருக்கலாம்.
 
-- Your fasting or post-meal readings are consistently high
+## Come and discuss if:
+
+- Your fasting or post-meal readings are repeatedly high
 - Your HbA1c is above your target
-- Your results are not matching how you feel
+- Your reports and how you feel do not match
 
-*References: American Diabetes Association, Standards of Care in Diabetes (diagnosis and classification; glycemic targets). This article is for general education and does not replace medical advice.*
+Bring your previous reports when you visit. Numbers make sense only when we see them together, over time.
+
+— DR.CPS Speciality & Diabetic Clinic, Podanur
+
+*Reference: American Diabetes Association, Standards of Care in Diabetes. General education only; not a substitute for medical advice.*
